@@ -24,6 +24,7 @@ Current versions of all skills. Agents can compare against local versions to che
 | free-tool-strategy | 1.2.0 | 2026-03-14 |
 | launch-strategy | 1.2.0 | 2026-03-14 |
 | lead-magnets | 1.0.0 | 2026-03-14 |
+| marca-de-lujo | 1.0.0 | 2026-11-30 |
 | marketing-ideas | 1.2.0 | 2026-03-14 |
 | marketing-psychology | 1.2.0 | 2026-03-14 |
 | onboarding-cro | 1.2.0 | 2026-03-14 |

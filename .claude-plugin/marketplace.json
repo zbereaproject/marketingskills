@@ -12,7 +12,7 @@
   "plugins": [
     {
       "name": "marketing-skills",
-      "description": "41 marketing skills for technical marketers and founders: ASO, CRO, copywriting, cold email, SEO, AI SEO, paid ads, ad creative, video production, image generation, co-marketing, churn prevention, pricing strategy, referral programs, revenue operations, sales enablement, customer research, site architecture, and more",
+      "description": "42 marketing skills for technical marketers and founders: ASO, CRO, copywriting, cold email, SEO, AI SEO, paid ads, ad creative, video production, image generation, co-marketing, churn prevention, pricing strategy, referral programs, revenue operations, sales enablement, customer research, site architecture, and more",
       "source": "./",
       "skills": [
         "./skills/ab-test-setup",
@@ -37,6 +37,7 @@
         "./skills/image",
         "./skills/launch-strategy",
         "./skills/lead-magnets",
+        "./skills/marca-de-lujo",
         "./skills/marketing-ideas",
         "./skills/marketing-psychology",
         "./skills/onboarding-cro",

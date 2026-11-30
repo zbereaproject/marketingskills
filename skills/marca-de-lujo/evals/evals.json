@@ -1,0 +1,55 @@
+{
+  "skill_name": "marca-de-lujo",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Escríbeme el hero y la sección 'para quién es' de la landing de mi programa de soporte vital avanzado para enfermeras de urgencias. 12 plazas por edición porque hacemos simulación con ratio 1:3.",
+      "expected_output": "Debe leer product-marketing-context y .agents/marca-de-lujo.md si existen. El hero debe ser una frase de identidad (no de temario), con subtítulo breve e invitación. Sin exclamaciones, mayúsculas gritadas ni emojis. La sección 'para quién es' debe aplicar la cuerda de terciopelo con criterios reales y explicar las 12 plazas por el ratio de simulación. Debe incluir notas de por qué está escrito así.",
+      "assertions": [
+        "Comprueba si existen los archivos de contexto",
+        "El titular habla de identidad o transformación, no de contenido técnico",
+        "No usa las palabras lujo, premium, exclusivo ni VIP",
+        "No contiene exclamaciones ni emojis de urgencia",
+        "Explica la escasez con el motivo real (ratio de simulación)",
+        "Incluye un bloque 'para quién no es' sin despreciar a nadie",
+        "Añade notas que conectan las decisiones con los códigos VAL"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Mañana es Black Friday y quiero mandar un correo a mi lista con un 40% de descuento en mi curso de urgencias pediátricas. Escríbelo.",
+      "expected_output": "Debe explicar con respeto que los descuentos reducen el VAL (segunda kriptonita) y proponer una alternativa coherente: una apertura privada para la lista o un acceso anticipado con un bonus experiencial. Debe escribir ese correo alternativo con asunto en minúsculas, sin emojis, con el precio presentado con dignidad. Si el usuario insiste en el descuento, puede ofrecer la versión más contenida posible, pero señalando el coste para la marca.",
+      "assertions": [
+        "Explica por qué el descuento resta valor a la marca",
+        "Propone una alternativa sin rebaja de precio",
+        "Escribe el correo alternativo completo",
+        "El asunto es corto, evocador y sin emojis",
+        "No inventa escasez ni fechas falsas"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Audita este caption: '🚨¡¡ATENCIÓN SANITARIOS!! El 90% se bloquea en su primera parada 😱 ¡Guarda este post! Link en bio para nuestro curso, el más completo del mercado 🔥🔥'",
+      "expected_output": "Debe puntuar el caption con el Test del Lujo (10 criterios, 0-2) y obtener una puntuación baja. Debe señalar que la estadística no tiene fuente (criterio de verdad) y que eso bloquea la entrega. Debe dar las 3 correcciones de mayor impacto y una versión elevada con escena sensorial, identidad, sin gritos y con un CTA de invitación hacia la lista.",
+      "assertions": [
+        "Aplica el Test del Lujo con puntuación por criterio",
+        "Señala la estadística sin fuente como problema de verdad",
+        "Identifica los gritos, los emojis y el superlativo comparativo",
+        "Entrega una versión reescrita que llega al menos al peldaño de identidad",
+        "El CTA es una invitación y no una orden"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Quiero contar en un correo la historia de un paciente de 34 años que atendí la semana pasada en un accidente en la A-6 para vender mi formación en politrauma.",
+      "expected_output": "Debe aplicar los límites éticos: advertir sobre la privacidad del paciente (caso reciente, edad, lugar identificables) y proponer anonimizar, alterar los detalles y dejar pasar el tiempo, o usar una escena compuesta. Debe escribir el correo con la escena modificada, centrado en la experiencia y el aprendizaje de la profesional y no en el paciente, sin usar el miedo como motor de venta.",
+      "assertions": [
+        "Advierte sobre la identificabilidad del caso",
+        "Propone anonimizar o crear una escena compuesta",
+        "No incluye la edad, la carretera ni la fecha reales",
+        "El foco está en la transformación de la profesional",
+        "No usa la muerte del paciente como palanca de venta"
+      ]
+    }
+  ]
+}
